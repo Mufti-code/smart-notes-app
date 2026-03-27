@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Notes App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1>📝 Smart Notes</h1>
+
+    <!-- AUTH FORM -->
+    <div id="authContainer">
+      <input type="text" id="usernameInput" placeholder="Username">
+      <input type="password" id="passwordInput" placeholder="Password">
+      <button onclick="login()">Login / Register</button>
+    </div>
+
+    <!-- MAIN APP -->
+    <div id="mainApp" class="hidden">
+
+      <div class="top-bar">
+        <button id="themeToggle">🌙</button>
+        <button onclick="logout()">Logout</button>
+      </div>
+
+      <div class="input-group">
+        <input type="text" id="noteInput" placeholder="Write a new note...">
+        <button onclick="addNote()">Add</button>
+      </div>
+
+      <div class="filters">
+        <button onclick="filterNotes('all', event)">All</button>
+        <button onclick="filterNotes('work', event)">Work</button>
+        <button onclick="filterNotes('personal', event)">Personal</button>
+      </div>
+
+      <p id="noteCounter" class="counter"></p>
+
+      <ul id="noteList"></ul>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+  <script src="auth.js"></script>
+  <script src="api.js"></script>
+</body>
+</html>
