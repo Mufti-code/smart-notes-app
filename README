@@ -1,0 +1,46 @@
+# 📝 Smart Notes App
+
+A modern and responsive **Smart Notes App** with CRUD, categories, fake authentication, and smooth UX.  
+Built with **HTML, CSS, and Vanilla JavaScript**, fully responsive and ready for portfolio.
+
+---
+
+## 🚀 Live Demo
+[https://smart-notes-app-phi.vercel.app](https://smart-notes-app-phi.vercel.app)
+
+---
+
+## 📸 Preview
+![Preview](preview.png)
+
+---
+
+## ⚡ Features
+- ✅ Add, edit, and delete notes (CRUD)
+- 🏷️ Categories: Work / Personal
+- 🔍 Filter notes by category
+- 🔐 Fake login / register (localStorage)
+- 🌗 Dark / Light mode toggle
+- 💾 Local storage persistence
+- 📊 Note counter & progress
+- ⚡ Smooth animations & modern UI
+- 📱 Fully responsive (mobile friendly)
+
+---
+
+## 🛠️ Tech Stack
+- HTML5
+- CSS3 (Flexbox + Custom UI)
+- Vanilla JavaScript (No framework)
+
+---
+
+## 📂 Project Structure
+```text
+smart-notes-app/
+│── index.html
+│── style.css
+│── script.js
+│── auth.js
+│── api.js
+│── preview.png
